@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Sekolah</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pontano+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Pontano Sans', sans-serif;
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        .fade-out {
+            animation: fadeOut 1s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes fadeOut {
+            from { opacity: 1; }
+            to { opacity: 0; }
+        }
+        
+        .bg-transition {
+            transition: background-image 1s ease-in-out;
+        }
+        
+        .dark-mode {
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+        
+        .dark-mode .card {
+            background-color: #2a2a2a;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        
+        .dark-mode .secondary-card {
+            background-color: #333333;
+        }
+        
+        .light-mode {
+            background-color: #f5f5f5;
+            color: #333333;
+        }
+        
+        .light-mode .card {
+            background-color: #ffffff;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .light-mode .secondary-card {
+            background-color: #e5e5e5;
+        }
+
+        .bg-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-size: cover;
+            background-position: center;
+            transition: opacity 1s ease-in-out;
+        }
+    </style>
+</head>
+<body class="min-h-screen relative">
+    <!-- Background Overlay -->
+    <div id="bgOverlay" class="bg-overlay"></div>
+    
+    <!-- Dark Mode Toggle -->
+    <button id="darkModeToggle" class="fixed top-4 right-4 z-50 p-3 rounded-full card transition-all duration-300 hover:scale-110">
+        <svg id="moonIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+        </svg>
+        <svg id="sunIcon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+        </svg>
+    </button>
+
+    <div class="container mx-auto px-4 py-8 max-w-md">
+        <!-- Greeting Section -->
+        <div class="text-center mb-6">
+            <h1 id="greeting" class="text-2xl font-semibold mb-2">Selamat pagi</h1>
+            <div class="flex items-center justify-center gap-2">
+                <h2 id="universityName" class="text-xl">Calon Mahasiswa UNAIR</h2>
+                <button id="editBtn" class="p-1 hover:opacity-70 transition-opacity">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Weekend Warning -->
+        <div id="weekendWarning" class="hidden mb-4 p-4 card rounded-lg text-center">
+            <p class="text-lg font-medium">🎉 Akhir Pekan! Bersenang-senanglah! 🎉</p>
+        </div>
+
+        <!-- Background Image Card -->
+        <div class="mb-6 rounded-2xl overflow-hidden shadow-lg">
+            <img id="timeImage" src="gambar/pagi.jpg" alt="Time background" class="w-full h-48 object-cover">
+        </div>
+
+        <!-- Main Countdown -->
+        <div class="card rounded-2xl p-6 mb-4 text-center">
+            <h3 id="mainEventName" class="text-lg mb-2 font-medium">Waktu Pulang</h3>
+            <div id="mainCountdown" class="text-6xl font-bold tracking-tight">00:00:00</div>
+        </div>
+
+        <!-- Secondary Countdown -->
+        <div class="secondary-card rounded-xl p-4 mb-6 flex justify-between items-center">
+            <span id="secondaryEventName" class="text-base font-medium">Istirahat Ke-2</span>
+            <span id="secondaryCountdown" class="text-2xl font-semibold">31:42</span>
+        </div>
+
+        <!-- Quotes Section -->
+        <div class="text-center mb-8 px-4">
+            <p id="quoteText" class="text-sm italic mb-2">"Education is the most powerful weapon which you can use to change the world."</p>
+            <p id="quoteAuthor" class="text-sm font-medium">- Nelson Mandela</p>
+        </div>
+
+        <!-- Support Button -->
+        <div class="text-center">
+            <a href="https://saweria.co/nflrahatta" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-yellow-500 text-white rounded-full hover:bg-yellow-600 transition-all duration-300 shadow-lg hover:shadow-xl">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                    <path d="M10 2a8 8 0 100 16 8 8 0 000-16zm1 11H9v-2h2v2zm0-4H9V5h2v4z"></path>
+                </svg>
+                Support via Saweria
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Data Storage
+        let currentTime = null;
+        let jadwalUtama = null;
+        let jadwalKecil = null;
+        let sapaanWaktu = null;
+        let quotes = [];
+        let currentQuoteIndex = 0;
+        let isDarkMode = false;
+
+        // localStorage Functions (menggantikan Cookie)
+        function setLocalStorage(name, value) {
+            try {
+                localStorage.setItem(name, value);
+                console.log(`✅ localStorage saved: ${name} = ${value}`);
+                return true;
+            } catch (error) {
+                console.error('❌ Failed to save to localStorage:', error);
+                return false;
+            }
+        }
+
+        function getLocalStorage(name) {
+            try {
+                const value = localStorage.getItem(name);
+                console.log(`📖 localStorage read: ${name} = ${value}`);
+                return value;
+            } catch (error) {
+                console.error('❌ Failed to read from localStorage:', error);
+                return null;
+            }
+        }
+
+        // Initialize
+        async function init() {
+            // Load saved university name or use default
+            const savedUniversity = getLocalStorage('universityName');
+            if (savedUniversity && savedUniversity.trim() !== '') {
+                document.getElementById('universityName').textContent = `Calon Mahasiswa ${savedUniversity}`;
+            } else {
+                document.getElementById('universityName').textContent = 'Calon Mahasiswa UNAIR';
+            }
+
+            // Load saved dark mode preference or set based on time
+            const savedDarkMode = getLocalStorage('darkMode');
+            if (savedDarkMode !== null) {
+                isDarkMode = savedDarkMode === 'true';
+            } else {
+                const hour = new Date().getHours();
+                isDarkMode = hour >= 18 || hour < 6;
+            }
+            applyDarkMode();
+
+            // Fetch current time from API
+            try {
+                const response = await fetch('http://worldtimeapi.org/api/timezone/Asia/Jakarta');
+                const data = await response.json();
+                currentTime = new Date(data.datetime);
+            } catch (error) {
+                console.error('Failed to fetch time from API, using local time:', error);
+                currentTime = new Date();
+            }
+
+            // Load JSON data
+            await loadJSONData();
+
+            // Start countdown
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+
+            // Update quotes
+            updateQuote();
+            setInterval(updateQuote, 20000);
+        }
+
+        async function loadJSONData() {
+            try {
+                const [utamaRes, kecilRes, sapaanRes, quotesRes] = await Promise.all([
+                    fetch('json/jadwal-utama.json'),
+                    fetch('json/jadwal-kecil.json'),
+                    fetch('json/sapaan-waktu.json'),
+                    fetch('json/quotes.json')
+                ]);
+
+                jadwalUtama = await utamaRes.json();
+                jadwalKecil = await kecilRes.json();
+                sapaanWaktu = await sapaanRes.json();
+                const quotesData = await quotesRes.json();
+                quotes = quotesData.quotes;
+
+                // Randomize starting quote
+                currentQuoteIndex = Math.floor(Math.random() * quotes.length);
+            } catch (error) {
+                console.error('Failed to load JSON data:', error);
+            }
+        }
+
+        function getDayName(date) {
+            const days = ['Minggu', 'Senin', 'Selasa', 'Rabu', 'Kamis', 'Jumat', 'Sabtu'];
+            return days[date.getDay()];
+        }
+
+        function parseTime(timeStr) {
+            const [hours, minutes, seconds] = timeStr.split(':').map(Number);
+            return { hours, minutes, seconds };
+        }
+
+        function getTimeDifference(targetTime) {
+            const target = parseTime(targetTime);
+            const now = new Date(currentTime);
+            const targetDate = new Date(now);
+            targetDate.setHours(target.hours, target.minutes, target.seconds, 0);
+
+            if (targetDate < now) {
+                targetDate.setDate(targetDate.getDate() + 1);
+            }
+
+            const diff = targetDate - now;
+            const hours = Math.floor(diff / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+            return { hours, minutes, seconds, totalMs: diff };
+        }
+
+        function formatTime(hours, minutes, seconds) {
+            return `${String(hours).padStart(2, '0')}:${String(minutes).padStart(2, '0')}:${String(seconds).padStart(2, '0')}`;
+        }
+
+        function getNextMonday() {
+            const now = new Date(currentTime);
+            const daysUntilMonday = (8 - now.getDay()) % 7 || 7;
+            const monday = new Date(now);
+            monday.setDate(now.getDate() + daysUntilMonday);
+            monday.setHours(6, 25, 0, 0);
+            
+            const diff = monday - now;
+            const hours = Math.floor(diff / (1000 * 60 * 60));
+            const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+            
+            return { hours, minutes, seconds };
+        }
+
+        function updateCountdown() {
+            currentTime = new Date(currentTime.getTime() + 1000);
+            
+            const dayName = getDayName(currentTime);
+            const isWeekend = dayName === 'Sabtu' || dayName === 'Minggu';
+
+            // Show/hide weekend warning
+            document.getElementById('weekendWarning').classList.toggle('hidden', !isWeekend);
+
+            if (isWeekend) {
+                // Show countdown to Monday
+                const mondayTime = getNextMonday();
+                document.getElementById('mainEventName').textContent = 'Masuk Sekolah';
+                document.getElementById('mainCountdown').textContent = formatTime(mondayTime.hours, mondayTime.minutes, mondayTime.seconds);
+                document.getElementById('secondaryEventName').textContent = '';
+                document.getElementById('secondaryCountdown').textContent = '';
+            } else {
+                // Update main countdown (jadwal utama)
+                updateMainCountdown(dayName);
+                
+                // Update secondary countdown (jadwal kecil)
+                updateSecondaryCountdown(dayName);
+            }
+
+            // Update greeting and background
+            updateGreetingAndBackground();
+        }
+
+        function updateMainCountdown(dayName) {
+            let schedule = null;
+            
+            if (jadwalUtama && jadwalUtama.jadwal_utama) {
+                if (dayName === 'Jumat') {
+                    schedule = jadwalUtama.jadwal_utama.jumat;
+                } else if (['Senin', 'Selasa', 'Rabu', 'Kamis'].includes(dayName)) {
+                    schedule = jadwalUtama.jadwal_utama.senin_kamis;
+                }
+            }
+
+            if (schedule) {
+                const now = currentTime.getHours() * 3600 + currentTime.getMinutes() * 60 + currentTime.getSeconds();
+                
+                for (let kegiatan of schedule.kegiatan) {
+                    const time = parseTime(kegiatan.waktu_selesai);
+                    const targetSeconds = time.hours * 3600 + time.minutes * 60 + time.seconds;
+                    
+                    if (targetSeconds > now) {
+                        const diff = getTimeDifference(kegiatan.waktu_selesai);
+                        document.getElementById('mainEventName').textContent = kegiatan.nama;
+                        document.getElementById('mainCountdown').textContent = formatTime(diff.hours, diff.minutes, diff.seconds);
+                        return;
+                    }
+                }
+                
+                // If all events passed, show next day's first event
+                document.getElementById('mainEventName').textContent = 'Masuk Sekolah (Besok)';
+                const nextDay = getTimeDifference('06:25:00');
+                document.getElementById('mainCountdown').textContent = formatTime(nextDay.hours, nextDay.minutes, nextDay.seconds);
+            }
+        }
+
+        function updateSecondaryCountdown(dayName) {
+            let schedule = null;
+            
+            if (jadwalKecil && jadwalKecil.jadwal_kecil) {
+                if (dayName === 'Senin') {
+                    schedule = jadwalKecil.jadwal_kecil.senin;
+                } else if (['Selasa', 'Rabu', 'Kamis'].includes(dayName)) {
+                    schedule = jadwalKecil.jadwal_kecil.selasa_rabu_kamis;
+                } else if (dayName === 'Jumat') {
+                    schedule = jadwalKecil.jadwal_kecil.jumat;
+                }
+            }
+
+            if (schedule) {
+                const now = currentTime.getHours() * 3600 + currentTime.getMinutes() * 60 + currentTime.getSeconds();
+                
+                for (let kegiatan of schedule.kegiatan) {
+                    const time = parseTime(kegiatan.waktu_selesai);
+                    const targetSeconds = time.hours * 3600 + time.minutes * 60 + time.seconds;
+                    
+                    if (targetSeconds > now) {
+                        const diff = getTimeDifference(kegiatan.waktu_selesai);
+                        document.getElementById('secondaryEventName').textContent = kegiatan.nama;
+                        document.getElementById('secondaryCountdown').textContent = formatTime(diff.hours, diff.minutes, diff.seconds);
+                        return;
+                    }
+                }
+                
+                document.getElementById('secondaryEventName').textContent = '';
+                document.getElementById('secondaryCountdown').textContent = '';
+            }
+        }
+
+        function updateGreetingAndBackground() {
+            if (!sapaanWaktu || !sapaanWaktu.sapaan_waktu) return;
+
+            const now = currentTime.getHours() * 3600 + currentTime.getMinutes() * 60 + currentTime.getSeconds();
+            
+            for (let sapaan of sapaanWaktu.sapaan_waktu) {
+                const time = parseTime(sapaan.waktu_selesai);
+                const targetSeconds = time.hours * 3600 + time.minutes * 60 + time.seconds;
+                
+                if (now < targetSeconds) {
+                    document.getElementById('greeting').textContent = `Selamat ${sapaan.nama.toLowerCase()},`;
+                    document.getElementById('timeImage').src = `gambar/${sapaan.gambar}`;
+                    document.getElementById('bgOverlay').style.backgroundImage = `url(gambar/${sapaan.gambar})`;
+                    document.getElementById('bgOverlay').style.opacity = '0.1';
+                    return;
+                }
+            }
+            
+            // Default to first greeting if time passed all
+            const firstSapaan = sapaanWaktu.sapaan_waktu[0];
+            document.getElementById('greeting').textContent = `Selamat ${firstSapaan.nama.toLowerCase()},`;
+            document.getElementById('timeImage').src = `gambar/${firstSapaan.gambar}`;
+            document.getElementById('bgOverlay').style.backgroundImage = `url(gambar/${firstSapaan.gambar})`;
+            document.getElementById('bgOverlay').style.opacity = '0.1';
+        }
+
+        function updateQuote() {
+            if (quotes.length === 0) return;
+
+            const quoteText = document.getElementById('quoteText');
+            const quoteAuthor = document.getElementById('quoteAuthor');
+
+            // Fade out
+            quoteText.classList.add('fade-out');
+            quoteAuthor.classList.add('fade-out');
+
+            setTimeout(() => {
+                // Update quote
+                const quote = quotes[currentQuoteIndex];
+                quoteText.textContent = `"${quote.kata}"`;
+                quoteAuthor.textContent = `- ${quote.tokoh}`;
+
+                // Fade in
+                quoteText.classList.remove('fade-out');
+                quoteAuthor.classList.remove('fade-out');
+                quoteText.classList.add('fade-in');
+                quoteAuthor.classList.add('fade-in');
+
+                // Move to next quote
+                currentQuoteIndex = (currentQuoteIndex + 1) % quotes.length;
+
+                setTimeout(() => {
+                    quoteText.classList.remove('fade-in');
+                    quoteAuthor.classList.remove('fade-in');
+                }, 1000);
+            }, 1000);
+        }
+
+        function applyDarkMode() {
+            const body = document.body;
+            const moonIcon = document.getElementById('moonIcon');
+            const sunIcon = document.getElementById('sunIcon');
+
+            if (isDarkMode) {
+                body.classList.remove('light-mode');
+                body.classList.add('dark-mode');
+                moonIcon.classList.add('hidden');
+                sunIcon.classList.remove('hidden');
+            } else {
+                body.classList.remove('dark-mode');
+                body.classList.add('light-mode');
+                moonIcon.classList.remove('hidden');
+                sunIcon.classList.add('hidden');
+            }
+
+            setLocalStorage('darkMode', isDarkMode.toString());
+        }
+
+        // Event Listeners
+        document.getElementById('darkModeToggle').addEventListener('click', (event) => {
+            event.stopPropagation();
+            event.preventDefault();
+            isDarkMode = !isDarkMode;
+            applyDarkMode();
+        });
+
+        document.getElementById('editBtn').addEventListener('click', (event) => {
+            event.stopPropagation();
+            event.preventDefault();
+            
+            const currentName = document.getElementById('universityName').textContent.replace('Calon Mahasiswa ', '');
+            const newName = prompt('Masukkan nama universitas:', currentName);
+            
+            if (newName !== null && newName.trim() !== '') {
+                const cleanName = newName.trim();
+                document.getElementById('universityName').textContent = `Calon Mahasiswa ${cleanName}`;
+                
+                // Simpan ke localStorage
+                const saved = setLocalStorage('universityName', cleanName);
+                
+                if (saved) {
+                    console.log('✅ Nama universitas berhasil disimpan!');
+                    // Optional: Tampilkan notifikasi sukses
+                } else {
+                    console.error('❌ Gagal menyimpan nama universitas');
+                }
+            }
+        });
+
+        // Start application
+        init();
+    </script>
+</body>
+</html>

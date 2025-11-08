@@ -1,0 +1,38 @@
+{
+  "jadwal_utama": {
+    "senin_kamis": {
+      "hari": ["Senin", "Selasa", "Rabu", "Kamis"],
+      "kegiatan": [
+        {
+          "nama": "Masuk sekolah",
+          "waktu_selesai": "06:25:00"
+        },
+        {
+          "nama": "Pulang sekolah",
+          "waktu_selesai": "15:31:18"
+        },
+        {
+          "nama": "Ekstra",
+          "waktu_selesai": "17:00:00"
+        }
+      ]
+    },
+    "jumat": {
+      "hari": ["Jumat"],
+      "kegiatan": [
+        {
+          "nama": "Masuk sekolah",
+          "waktu_selesai": "06:25:00"
+        },
+        {
+          "nama": "Pulang sekolah",
+          "waktu_selesai": "15:16:18"
+        },
+        {
+          "nama": "Ekstra",
+          "waktu_selesai": "17:00:00"
+        }
+      ]
+    }
+  }
+}

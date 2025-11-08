@@ -1,0 +1,592 @@
+{
+  "quotes": [
+    {
+      "kata": "Education is the most powerful weapon which you can use to change the world.",
+      "tokoh": "Nelson Mandela"
+    },
+    {
+      "kata": "Education is not the filling of a pail, but the lighting of a fire.",
+      "tokoh": "W.B. Yeats"
+    },
+    {
+      "kata": "The beautiful thing about learning is that nobody can take it away from you.",
+      "tokoh": "B.B. King"
+    },
+    {
+      "kata": "Education is the passport to the future, for tomorrow belongs to those who prepare for it today.",
+      "tokoh": "Malcolm X"
+    },
+    {
+      "kata": "The more that you read, the more things you will know. The more that you learn, the more places you'll go.",
+      "tokoh": "Dr. Seuss"
+    },
+    {
+      "kata": "Intelligence plus character—that is the goal of true education.",
+      "tokoh": "Martin Luther King Jr."
+    },
+    {
+      "kata": "Education is not preparation for life; education is life itself.",
+      "tokoh": "John Dewey"
+    },
+    {
+      "kata": "The function of education is to teach one to think intensively and to think critically.",
+      "tokoh": "Martin Luther King Jr."
+    },
+    {
+      "kata": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+      "tokoh": "Mahatma Gandhi"
+    },
+    {
+      "kata": "An investment in knowledge pays the best interest.",
+      "tokoh": "Benjamin Franklin"
+    },
+    {
+      "kata": "Tell me and I forget, teach me and I may remember, involve me and I learn.",
+      "tokoh": "Benjamin Franklin"
+    },
+    {
+      "kata": "The roots of education are bitter, but the fruit is sweet.",
+      "tokoh": "Aristotle"
+    },
+    {
+      "kata": "Education is the key to unlocking the world, a passport to freedom.",
+      "tokoh": "Oprah Winfrey"
+    },
+    {
+      "kata": "The mind is not a vessel to be filled, but a fire to be kindled.",
+      "tokoh": "Plutarch"
+    },
+    {
+      "kata": "Education breeds confidence. Confidence breeds hope. Hope breeds peace.",
+      "tokoh": "Confucius"
+    },
+    {
+      "kata": "The only person who is educated is the one who has learned how to learn and change.",
+      "tokoh": "Carl Rogers"
+    },
+    {
+      "kata": "Education is what remains after one has forgotten what one has learned in school.",
+      "tokoh": "Albert Einstein"
+    },
+    {
+      "kata": "It is the mark of an educated mind to be able to entertain a thought without accepting it.",
+      "tokoh": "Aristotle"
+    },
+    {
+      "kata": "Learning never exhausts the mind.",
+      "tokoh": "Leonardo da Vinci"
+    },
+    {
+      "kata": "The great aim of education is not knowledge but action.",
+      "tokoh": "Herbert Spencer"
+    },
+    {
+      "kata": "Success is no accident. It is hard work, perseverance, learning, studying, sacrifice.",
+      "tokoh": "Pele"
+    },
+    {
+      "kata": "The expert in anything was once a beginner.",
+      "tokoh": "Helen Hayes"
+    },
+    {
+      "kata": "Don't let what you cannot do interfere with what you can do.",
+      "tokoh": "John Wooden"
+    },
+    {
+      "kata": "You don't have to be great to start, but you have to start to be great.",
+      "tokoh": "Zig Ziglar"
+    },
+    {
+      "kata": "The secret of getting ahead is getting started.",
+      "tokoh": "Mark Twain"
+    },
+    {
+      "kata": "Learning is a treasure that will follow its owner everywhere.",
+      "tokoh": "Chinese Proverb"
+    },
+    {
+      "kata": "The capacity to learn is a gift; the ability to learn is a skill; the willingness to learn is a choice.",
+      "tokoh": "Brian Herbert"
+    },
+    {
+      "kata": "Study hard what interests you the most in the most undisciplined, irreverent way possible.",
+      "tokoh": "Richard Feynman"
+    },
+    {
+      "kata": "Education's purpose is to replace an empty mind with an open one.",
+      "tokoh": "Malcolm Forbes"
+    },
+    {
+      "kata": "The mind once enlightened cannot again become dark.",
+      "tokoh": "Thomas Paine"
+    },
+    {
+      "kata": "Develop a passion for learning. If you do, you will never cease to grow.",
+      "tokoh": "Anthony J. D'Angelo"
+    },
+    {
+      "kata": "Education is the movement from darkness to light.",
+      "tokoh": "Allan Bloom"
+    },
+    {
+      "kata": "The beautiful thing about learning is nobody can take it away from you.",
+      "tokoh": "B.B. King"
+    },
+    {
+      "kata": "Anyone who stops learning is old, whether at twenty or eighty.",
+      "tokoh": "Henry Ford"
+    },
+    {
+      "kata": "There is no end to education. It is not that you read a book, pass an examination, and finish with education.",
+      "tokoh": "Jiddu Krishnamurti"
+    },
+    {
+      "kata": "The whole purpose of education is to turn mirrors into windows.",
+      "tokoh": "Sydney J. Harris"
+    },
+    {
+      "kata": "Be so good they can't ignore you.",
+      "tokoh": "Steve Martin"
+    },
+    {
+      "kata": "Strive for progress, not perfection.",
+      "tokoh": "Unknown"
+    },
+    {
+      "kata": "Consistency is the key to success.",
+      "tokoh": "Unknown"
+    },
+    {
+      "kata": "Your only limit is your mind.",
+      "tokoh": "Unknown"
+    },
+    {
+      "kata": "Dream big, work hard, stay focused.",
+      "tokoh": "Unknown"
+    },
+    {
+      "kata": "The future belongs to those who believe in the beauty of their dreams.",
+      "tokoh": "Eleanor Roosevelt"
+    },
+    {
+      "kata": "Education is teaching our children to desire the right things.",
+      "tokoh": "Plato"
+    },
+    {
+      "kata": "The highest result of education is tolerance.",
+      "tokoh": "Helen Keller"
+    },
+    {
+      "kata": "Education is simply the soul of a society as it passes from one generation to another.",
+      "tokoh": "G.K. Chesterton"
+    },
+    {
+      "kata": "Knowledge is power. Information is liberating.",
+      "tokoh": "Kofi Annan"
+    },
+    {
+      "kata": "Learning is not attained by chance, it must be sought for with ardor and attended to with diligence.",
+      "tokoh": "Abigail Adams"
+    },
+    {
+      "kata": "Education is one thing no one can take away from you.",
+      "tokoh": "Elin Nordegren"
+    },
+    {
+      "kata": "Change is the end result of all true learning.",
+      "tokoh": "Leo Buscaglia"
+    },
+    {
+      "kata": "The best way to predict your future is to create it.",
+      "tokoh": "Abraham Lincoln"
+    },
+    {
+      "kata": "If you think education is expensive, try ignorance.",
+      "tokoh": "Andy McIntyre"
+    },
+    {
+      "kata": "A good education is a foundation for a better future.",
+      "tokoh": "Elizabeth Warren"
+    },
+    {
+      "kata": "Education is not a problem. Education is an opportunity.",
+      "tokoh": "Lyndon B. Johnson"
+    },
+    {
+      "kata": "The aim of education should be to teach us rather how to think, than what to think.",
+      "tokoh": "James Beattie"
+    },
+    {
+      "kata": "Education is a continual process, it's like a bicycle. If you don't pedal you don't go forward.",
+      "tokoh": "George Weah"
+    },
+    {
+      "kata": "The principle goal of education is to create people who are capable of doing new things.",
+      "tokoh": "Jean Piaget"
+    },
+    {
+      "kata": "Education is the ability to listen to almost anything without losing your temper or your self-confidence.",
+      "tokoh": "Robert Frost"
+    },
+    {
+      "kata": "Upon the subject of education, I can only say that I view it as the most important subject which we as a people may be engaged in.",
+      "tokoh": "Abraham Lincoln"
+    },
+    {
+      "kata": "Real learning comes about when the competitive spirit has ceased.",
+      "tokoh": "Jiddu Krishnamurti"
+    },
+    {
+      "kata": "One learns from books and example only that certain things can be done. Actual learning requires that you do those things.",
+      "tokoh": "Frank Herbert"
+    },
+    {
+      "kata": "The goal of education is the advancement of knowledge and the dissemination of truth.",
+      "tokoh": "John F. Kennedy"
+    },
+    {
+      "kata": "Education would be much more effective if its purpose was to ensure that by the time they leave school every boy and girl should know how much they do not know.",
+      "tokoh": "William Haley"
+    },
+    {
+      "kata": "The only thing that interferes with my learning is my education.",
+      "tokoh": "Albert Einstein"
+    },
+    {
+      "kata": "I have never let my schooling interfere with my education.",
+      "tokoh": "Mark Twain"
+    },
+    {
+      "kata": "Learning starts with failure; the first failure is the beginning of education.",
+      "tokoh": "John Hersey"
+    },
+    {
+      "kata": "The direction in which education starts a person will determine their future life.",
+      "tokoh": "Plato"
+    },
+    {
+      "kata": "Knowledge will bring you the opportunity to make a difference.",
+      "tokoh": "Claire Fagin"
+    },
+    {
+      "kata": "Whatever the cost of our libraries, the price is cheap compared to that of an ignorant nation.",
+      "tokoh": "Walter Cronkite"
+    },
+    {
+      "kata": "You learn something every day if you pay attention.",
+      "tokoh": "Ray LeBlond"
+    },
+    {
+      "kata": "Education is the best friend. An educated person is respected everywhere.",
+      "tokoh": "Chanakya"
+    },
+    {
+      "kata": "The only educated person is the one who has learned how to learn and change.",
+      "tokoh": "Carl Rogers"
+    },
+    {
+      "kata": "A person who won't read has no advantage over one who can't read.",
+      "tokoh": "Mark Twain"
+    },
+    {
+      "kata": "Education is not just about going to school and getting a degree. It's about widening your knowledge.",
+      "tokoh": "Shakuntala Devi"
+    },
+    {
+      "kata": "The roots of education are bitter, but the fruit is sweet.",
+      "tokoh": "Aristotle"
+    },
+    {
+      "kata": "Reading is to the mind what exercise is to the body.",
+      "tokoh": "Joseph Addison"
+    },
+    {
+      "kata": "Education is the kindling of a flame, not the filling of a vessel.",
+      "tokoh": "Socrates"
+    },
+    {
+      "kata": "Do not train a child to learn by force or harshness; but direct them to it by what amuses their minds.",
+      "tokoh": "Plato"
+    },
+    {
+      "kata": "In learning you will teach, and in teaching you will learn.",
+      "tokoh": "Phil Collins"
+    },
+    {
+      "kata": "The whole art of teaching is only the art of awakening the natural curiosity of young minds.",
+      "tokoh": "Anatole France"
+    },
+    {
+      "kata": "We learn more by looking for the answer to a question and not finding it than we do from learning the answer itself.",
+      "tokoh": "Lloyd Alexander"
+    },
+    {
+      "kata": "It is the mark of an educated mind to be able to entertain a thought without accepting it.",
+      "tokoh": "Aristotle"
+    },
+    {
+      "kata": "The world is a book and those who do not travel read only one page.",
+      "tokoh": "Saint Augustine"
+    },
+    {
+      "kata": "Your education is a dress rehearsal for a life that is yours to lead.",
+      "tokoh": "Nora Ephron"
+    },
+    {
+      "kata": "The more I read, the more I acquire, the more certain I am that I know nothing.",
+      "tokoh": "Voltaire"
+    },
+    {
+      "kata": "Think before you speak. Read before you think.",
+      "tokoh": "Fran Lebowitz"
+    },
+    {
+      "kata": "A well-educated mind will always have more questions than answers.",
+      "tokoh": "Helen Keller"
+    },
+    {
+      "kata": "In a time of drastic change it is the learners who inherit the future.",
+      "tokoh": "Eric Hoffer"
+    },
+    {
+      "kata": "The more you know, the more you realize you don't know.",
+      "tokoh": "Aristotle"
+    },
+    {
+      "kata": "Education is what survives when what has been learned has been forgotten.",
+      "tokoh": "B.F. Skinner"
+    },
+    {
+      "kata": "The object of education is to prepare the young to educate themselves throughout their lives.",
+      "tokoh": "Robert M. Hutchins"
+    },
+    {
+      "kata": "Give a person a fish and you feed them for a day; teach a person to fish and you feed them for a lifetime.",
+      "tokoh": "Maimonides"
+    },
+    {
+      "kata": "Children must be taught how to think, not what to think.",
+      "tokoh": "Margaret Mead"
+    },
+    {
+      "kata": "Teaching kids to count is fine, but teaching them what counts is best.",
+      "tokoh": "Bob Talbert"
+    },
+    {
+      "kata": "I like a teacher who gives you something to take home to think about besides homework.",
+      "tokoh": "Lily Tomlin"
+    },
+    {
+      "kata": "Nine tenths of education is encouragement.",
+      "tokoh": "Anatole France"
+    },
+    {
+      "kata": "The task of the modern educator is not to cut down jungles, but to irrigate deserts.",
+      "tokoh": "C.S. Lewis"
+    },
+    {
+      "kata": "The best teachers are those who show you where to look but don't tell you what to see.",
+      "tokoh": "Alexandra K. Trenfor"
+    },
+    {
+      "kata": "Education is learning what you didn't even know you didn't know.",
+      "tokoh": "Daniel J. Boorstin"
+    },
+    {
+      "kata": "All who have meditated on the art of governing mankind have been convinced that the fate of empires depends on the education of youth.",
+      "tokoh": "Aristotle"
+    },
+    {
+      "kata": "It takes courage to grow up and become who you really are.",
+      "tokoh": "E.E. Cummings"
+    },
+    {
+      "kata": "The only way to do great work is to love what you do.",
+      "tokoh": "Steve Jobs"
+    },
+    {
+      "kata": "Believe you can and you're halfway there.",
+      "tokoh": "Theodore Roosevelt"
+    },
+    {
+      "kata": "Don't watch the clock; do what it does. Keep going.",
+      "tokoh": "Sam Levenson"
+    },
+    {
+      "kata": "The future depends on what you do today.",
+      "tokoh": "Mahatma Gandhi"
+    },
+    {
+      "kata": "Everything you've ever wanted is on the other side of fear.",
+      "tokoh": "George Addair"
+    },
+    {
+      "kata": "Success is not final, failure is not fatal: it is the courage to continue that counts.",
+      "tokoh": "Winston Churchill"
+    },
+    {
+      "kata": "Hardships often prepare ordinary people for an extraordinary destiny.",
+      "tokoh": "C.S. Lewis"
+    },
+    {
+      "kata": "The only impossible journey is the one you never begin.",
+      "tokoh": "Tony Robbins"
+    },
+    {
+      "kata": "In the middle of difficulty lies opportunity.",
+      "tokoh": "Albert Einstein"
+    },
+    {
+      "kata": "What we learn with pleasure we never forget.",
+      "tokoh": "Alfred Mercier"
+    },
+    {
+      "kata": "Education is not received. It is achieved.",
+      "tokoh": "Unknown"
+    },
+    {
+      "kata": "Your attitude, not your aptitude, will determine your altitude.",
+      "tokoh": "Zig Ziglar"
+    },
+    {
+      "kata": "The expert in anything was once a beginner.",
+      "tokoh": "Helen Hayes"
+    },
+    {
+      "kata": "You are never too old to set another goal or to dream a new dream.",
+      "tokoh": "C.S. Lewis"
+    },
+    {
+      "kata": "It always seems impossible until it's done.",
+      "tokoh": "Nelson Mandela"
+    },
+    {
+      "kata": "The secret to getting ahead is getting started.",
+      "tokoh": "Mark Twain"
+    },
+    {
+      "kata": "Don't limit yourself. Many people limit themselves to what they think they can do.",
+      "tokoh": "Mary Kay Ash"
+    },
+    {
+      "kata": "If opportunity doesn't knock, build a door.",
+      "tokoh": "Milton Berle"
+    },
+    {
+      "kata": "The difference between ordinary and extraordinary is that little extra.",
+      "tokoh": "Jimmy Johnson"
+    },
+    {
+      "kata": "Education is the foundation upon which we build our future.",
+      "tokoh": "Christine Gregoire"
+    },
+    {
+      "kata": "I am still learning.",
+      "tokoh": "Michelangelo"
+    },
+    {
+      "kata": "The beautiful thing about learning is that no one can take it away from you.",
+      "tokoh": "B.B. King"
+    },
+    {
+      "kata": "Start where you are. Use what you have. Do what you can.",
+      "tokoh": "Arthur Ashe"
+    },
+    {
+      "kata": "Fall seven times, stand up eight.",
+      "tokoh": "Japanese Proverb"
+    },
+    {
+      "kata": "Everything is hard before it is easy.",
+      "tokoh": "Goethe"
+    },
+    {
+      "kata": "The journey of a thousand miles begins with one step.",
+      "tokoh": "Lao Tzu"
+    },
+    {
+      "kata": "That which does not kill us makes us stronger.",
+      "tokoh": "Friedrich Nietzsche"
+    },
+    {
+      "kata": "Life is 10% what happens to you and 90% how you react to it.",
+      "tokoh": "Charles R. Swindoll"
+    },
+    {
+      "kata": "With the new day comes new strength and new thoughts.",
+      "tokoh": "Eleanor Roosevelt"
+    },
+    {
+      "kata": "The only way to achieve the impossible is to believe it is possible.",
+      "tokoh": "Charles Kingsleigh"
+    },
+    {
+      "kata": "Success is stumbling from failure to failure with no loss of enthusiasm.",
+      "tokoh": "Winston Churchill"
+    },
+    {
+      "kata": "An investment in knowledge always pays the best interest.",
+      "tokoh": "Benjamin Franklin"
+    },
+    {
+      "kata": "Education is the most powerful weapon you can use to change the world.",
+      "tokoh": "Nelson Mandela"
+    },
+    {
+      "kata": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+      "tokoh": "Ralph Waldo Emerson"
+    },
+    {
+      "kata": "The only person you are destined to become is the person you decide to be.",
+      "tokoh": "Ralph Waldo Emerson"
+    },
+    {
+      "kata": "Go confidently in the direction of your dreams! Live the life you've imagined.",
+      "tokoh": "Henry David Thoreau"
+    },
+    {
+      "kata": "Twenty years from now you will be more disappointed by the things that you didn't do than by the ones you did do.",
+      "tokoh": "Mark Twain"
+    },
+    {
+      "kata": "The best time to plant a tree was 20 years ago. The second best time is now.",
+      "tokoh": "Chinese Proverb"
+    },
+    {
+      "kata": "Education is the passport to the future.",
+      "tokoh": "Malcolm X"
+    },
+    {
+      "kata": "The mind is not a vessel to be filled but a fire to be kindled.",
+      "tokoh": "Plutarch"
+    },
+    {
+      "kata": "Knowledge is the eye of desire and can become the pilot of the soul.",
+      "tokoh": "Will Durant"
+    },
+    {
+      "kata": "Education is for improving the lives of others and for leaving your community and world better than you found it.",
+      "tokoh": "Marian Wright Edelman"
+    },
+    {
+      "kata": "The mediocre teacher tells. The good teacher explains. The superior teacher demonstrates. The great teacher inspires.",
+      "tokoh": "William Arthur Ward"
+    },
+    {
+      "kata": "Learning is not a spectator sport.",
+      "tokoh": "D. Blocher"
+    },
+    {
+      "kata": "Wisdom is not a product of schooling but of the lifelong attempt to acquire it.",
+      "tokoh": "Albert Einstein"
+    },
+    {
+      "kata": "Don't just teach your children to read. Teach them to question what they read.",
+      "tokoh": "George Carlin"
+    },
+    {
+      "kata": "The important thing is not to stop questioning. Curiosity has its own reason for existence.",
+      "tokoh": "Albert Einstein"
+    }
+  ]
+}
