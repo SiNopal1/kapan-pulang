@@ -1,6 +1,16 @@
 {
   "sapaan_waktu": [
     {
+      "nama": "Malam",
+      "waktu_selesai": "01:00:00",
+      "gambar": "malam.jpg"
+    },
+    {
+      "nama": "Sepertiga Malam",
+      "waktu_selesai": "03:30:00",
+      "gambar": "malam.jpg"
+    },
+    {
       "nama": "Pagi",
       "waktu_selesai": "10:30:00",
       "gambar": "pagi.jpg"
@@ -17,12 +27,7 @@
     },
     {
       "nama": "Malam",
-      "waktu_selesai": "01:00:00",
-      "gambar": "malam.jpg"
-    },
-    {
-      "nama": "Sepertiga malam",
-      "waktu_selesai": "03:30:00",
+      "waktu_selesai": "23:59:59",
       "gambar": "malam.jpg"
     }
   ]
